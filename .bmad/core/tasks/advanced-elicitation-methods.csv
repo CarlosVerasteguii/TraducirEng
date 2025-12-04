@@ -47,5 +47,10 @@ num,category,method_name,description,output_pattern
 46,learning,Active Recall Testing,Test understanding without references to verify true knowledge - essential for identifying gaps,test → gaps → reinforcement
 47,philosophical,Occam's Razor Application,Find the simplest sufficient explanation by eliminating unnecessary complexity - essential for debugging,options → simplification → selection
 48,philosophical,Trolley Problem Variations,Explore ethical trade-offs through moral dilemmas - valuable for understanding values and difficult decisions,dilemma → analysis → decision
-49,retrospective,Hindsight Reflection,Imagine looking back from the future to gain perspective - powerful for project reviews,future view → insights → application
-50,retrospective,Lessons Learned Extraction,Systematically identify key takeaways and actionable improvements - essential for continuous improvement,experience → lessons → actions
+50,retrospective,Lessons Learned Extraction,Systematically identify key takeaways and actionable improvements - essential for continuous improvement,experience -> lessons -> actions
+51,plan,Parity Diff Drill,Use SA/ESE.php as source-of-truth to map every section/feature into the target helpers/FormatosSA/ESEING.php ensuring logic/props/layout match,baseline -> deltas -> merge plan
+52,plan,Translation Guardrails,Separate static vs dynamic text: static goes to English; dynamic wraps Traductor::traducirIngles when needed; keep names/directions/razones sociales intact,static -> dynamic -> apply rules
+53,plan,Non-Translatable Audit,Enumerate data that must remain untouched (names addresses company names identifiers) and mark them to skip translation,fields -> decision -> protection
+54,plan,Layout Overflow Check,Scan English labels for overflow risk; adjust widths/fonts minimally to preserve the Spanish layout while fitting longer text,labels -> fit check -> minimal tweaks
+55,plan,Legacy Reuse Filter,Consult ESEING (1).php only for phrasing patterns in English; discard its logic/structure to avoid reintroducing obsolete code,legacy review -> phrase reuse -> discard logic
+56,plan,Source Integrity Lock,Keep FPDF inheritance and existing assets (fonts/images/paths) identical to ESE.php; avoid re-adding FPDI/traits unless a new dependency is discovered,inheritance -> assets -> guardrails

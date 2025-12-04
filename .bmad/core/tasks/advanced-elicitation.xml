@@ -17,9 +17,19 @@
     <i>4. The enhanced content replaces the original section content in the output document</i>
   </integration>
 
+  <critical-context>
+    <i>Source of truth: `SA/ESE.php` (FPDF). Target: `helpers/FormatosSA/ESEING.php` class `ESEINGE` constructor ("P","pt","Letter").</i>
+    <i>Do NOT reintroduce FPDI or mc_table3/traits from `ESEING (1).php`; use that file only for phrasing examples in English.</i>
+    <i>Translation rules: static text -> English; dynamic text -> wrap with `Traductor::traducirIngles` when needed; keep names/directions/razones sociales unchanged.</i>
+    <i>Assets: reuse fonts/images/paths exactly as in `ESE.php`.</i>
+    <i>Layout: adjust widths/fonts minimally only if English labels overflow.</i>
+    <i>Legacy: `ESEING (1).php` is obsolete; `ESE.php` is the real version to mirror.</i>
+  </critical-context>
+
   <flow>
     <step n="1" title="Method Registry Loading">
       <action>Load and read {{methods}} and {{agent-party}}</action>
+      <action>Load plan file `.cursor/plans/actualizar-y-traducir-eseing-php-d2c42eaf.plan.md` and the boss answers (source-of-truth notes) as constraints.</action>
 
       <csv-structure>
         <i>category: Method grouping (core, structural, risk, etc.)</i>
